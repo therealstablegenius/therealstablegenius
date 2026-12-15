@@ -31,3 +31,7 @@ Pairing and live health monitoring are free on every account. Video and masters 
 Windows, macOS, Linux, Raspberry Pi 5, iPhone and iPad, Android and ChromeOS. Setup steps for each are on the [Platforms page](https://bluebackbraodcast.cricket/platforms/).
 
 Coming soon: cloud dailies and post, one-click installers, a desktop app, hardware tally lights, YouTube chat and remote guest links.
+
+## Also from Howard
+
+**[The Exotic Bath Company](https://theexoticbathcompany.wordpress.com)**: Heaven & Hell, a Seven Deadly Sins soap series from Kansas City. Seven sins, seven virtues, fourteen handmade bars, plus gift sets. Scrub the hell out of your life. [Shop](https://theexoticbathcompany.wordpress.com/shop/) · [Order](https://theexoticbathcompany.wordpress.com/order/)
