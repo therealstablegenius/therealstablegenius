@@ -1,0 +1,33 @@
+# Blueback Broadcast
+
+Live multi-cam production from the phone up. Phones record the masters, your headend switches the show, and the cloud keeps an eye on every camera from anywhere.
+
+**Live site:** [bluebackbraodcast.cricket](https://bluebackbraodcast.cricket) · [Features](https://bluebackbraodcast.cricket/features/) · [Platforms](https://bluebackbraodcast.cricket/platforms/) · [Pricing](https://bluebackbraodcast.cricket/pricing/) · [Try the studio demo](https://bluebackbraodcast.cricket/demo/studio/)
+
+## New in 3.2: Blueback Studio
+
+A broadcast switching console that runs in any browser and drives the Blueback headend, OBS Studio or a Blackmagic ATEM (through Bitfocus Companion).
+
+- **Switching:** program and preview, multiview layouts, cut, mix, dip, stinger and fade to black, T-bar, tally, keyboard, MIDI and Stream Deck control, node failover.
+- **Monitoring tools:** 2.39, 1.85, 16:9, 9:16 and 4:3 framing guides, safe areas and thirds, .cube viewing LUTs, focus peaking, zebras, false color, 1:1 punch-in, audio meters and a loudness readout.
+- **Production:** projects and slate, take and clip markers, an automatic log with CSV and JSON export, a frame-grab vault, and eight show presets with matching audio profiles.
+- **Client review links:** expiring, optional password, viewer cap, timestamped notes, instant revoke.
+- **Roles:** director, camera operator and 1st AC, producer and script supervisor, talent tally, prompter, monitor.
+- **AI co-pilot:** Director, Clipper, Audio and Sentinel agents, push-to-talk voice commands, a local language model on your own workstation, and a constraint gate that requires human approval for irreversible actions, with a verifiable proof ledger. Manual controls never pass through AI.
+- **Agent tools:** connect your own agent through the Model Context Protocol under the same rules.
+
+## Plans
+
+| Plan | Price | Camera feeds |
+|---|---|---|
+| Indie / Crew | $50 / month | 2 |
+| Semi-Pro Unit | $100 / month | 6 |
+| God-Tier Studio | Custom | Unlimited, every feature |
+
+Pairing and live health monitoring are free on every account. Video and masters stay on your own equipment.
+
+## Runs on
+
+Windows, macOS, Linux, Raspberry Pi 5, iPhone and iPad, Android and ChromeOS. Setup steps for each are on the [Platforms page](https://bluebackbraodcast.cricket/platforms/).
+
+Coming soon: cloud dailies and post, one-click installers, a desktop app, hardware tally lights, YouTube chat and remote guest links.
