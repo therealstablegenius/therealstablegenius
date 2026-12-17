@@ -2,7 +2,7 @@
 
 Live multi-cam production from the phone up. Phones record the masters, your headend switches the show, and the cloud keeps an eye on every camera from anywhere.
 
-**Live site:** [bluebackbraodcast.cricket](https://bluebackbraodcast.cricket) · [Features](https://bluebackbraodcast.cricket/features/) · [Platforms](https://bluebackbraodcast.cricket/platforms/) · [Pricing](https://bluebackbraodcast.cricket/pricing/) · [Try the studio demo](https://bluebackbraodcast.cricket/demo/studio/)
+**Live site:** [bluebackbroadcast.com](https://bluebackbroadcast.com) · [Features](https://bluebackbroadcast.com/features/) · [Platforms](https://bluebackbroadcast.com/platforms/) · [Pricing](https://bluebackbroadcast.com/pricing/) · [Try the studio demo](https://bluebackbroadcast.com/demo/studio/)
 
 ## New in 3.2: Blueback Studio
 
@@ -28,7 +28,7 @@ Pairing and live health monitoring are free on every account. Video and masters 
 
 ## Runs on
 
-Windows, macOS, Linux, Raspberry Pi 5, iPhone and iPad, Android and ChromeOS. Setup steps for each are on the [Platforms page](https://bluebackbraodcast.cricket/platforms/).
+Windows, macOS, Linux, Raspberry Pi 5, iPhone and iPad, Android and ChromeOS. Setup steps for each are on the [Platforms page](https://bluebackbroadcast.com/platforms/).
 
 Coming soon: cloud dailies and post, one-click installers, a desktop app, hardware tally lights, YouTube chat and remote guest links.
 
