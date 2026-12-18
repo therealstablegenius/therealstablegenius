@@ -6,7 +6,7 @@ Howard Rice Media (HRM) is one house, built from the ground up in Kansas City, e
 
 **The stack:** AXIOM0 → Ollama → Ezmerelda. AXIOM0 is the state layer that works rigorously with partial evidence, separating known from unknown; Ollama is sovereign inference; Ezmerelda is the native intelligence on top — Raspberry Pi at the edge, cloud behind it. [Blueback 3D Engine](https://github.com/therealstablegenius/blueback3dengine) runs on the same discipline: SDF HyperEngine, deterministic pipeline, manifest chain-of-custody.
 
-**Products:** [ELI V53 Workstation](https://eliworkstation.com), [DreamBook Guardian](https://deamcarchersmc.com/dreambook) rider safety, [Say the Name](https://saythename.cricket) speech devices, Hidden Hands beacon event services, Truck It Up and PeerPay (sandbox only).
+**Products:** [ELI V53 Workstation](https://eliworkstation.com), [DreamBook Guardian](https://deamcarchersmc.com/dreambook) rider safety, [Say the Name](https://saythename.cricket) speech devices, Hidden Hands beacon event services, Truck It Up, PeerPay (sandbox only) and [The Exotic Bath Company Home Collection](https://exoticbathco.com) — eleven collections of personalized luxury metal plates in a SaaS PWA design studio, made to order on an AXIOM0 lifecycle; checkout gated until Stripe test and vendor validation clear.
 
 **The coin:** [AFROLEDGER](https://afroledger.org) — GDK and AFK, 100,000 fixed supply each; an economy for enslaved descendants, where verified good deeds earn rewards people can actually spend. Test-network rehearsal only — practice koins, no value, audit and legal gates ahead.
 
@@ -53,6 +53,8 @@ Coming soon: cloud dailies and post, one-click installers, a desktop app, hardwa
 ## Also from Howard
 
 **[The Exotic Bath Company](https://theexoticbathcompany.wordpress.com)**: Heaven & Hell, a Seven Deadly Sins soap series from Kansas City. Seven sins, seven virtues, fourteen bars hand-labeled in Kansas City, plus gift sets. Scrub the hell out of your life. [Shop](https://theexoticbathcompany.wordpress.com/shop/) · [Order](https://theexoticbathcompany.wordpress.com/order/)
+
+**[Exotic Bath Company — Home Collection](https://exoticbathco.com)**: Luxury begins before you enter the door. SaaS PWA storefront expanding Exotic Bath beyond the bathroom: eleven collections of personalized luxury metal plates (Signature Address, Family Heritage crests, Grand Entrance, Private Sanctuary, Eternal Legacy, Executive Identity, Garden & Estate, Nursery & Heirloom, Wedding Threshold, Pet Legacy, Municipal), bespoke design studio with live preview and product photos, order-by-email intake, executive dashboard, and an AXIOM0 order lifecycle — proof approved, payment verified, quality passed, vendor submitted, white-label dropship — with no inventory carried. Checkout gated honestly until Stripe test keys and vendor validation clear.
 
 **[Blueback World News](https://bluebackworldnews.com)**: Kansas City's weekly paper in print, on the web and on air. Local, regional and national sections, high school and college coverage, The Boom Boom Room for creatives, and Blueback TV.
 
