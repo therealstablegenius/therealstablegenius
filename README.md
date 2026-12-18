@@ -1,3 +1,21 @@
+# Howard Rice Media — the HRM ecosystem
+
+Howard Rice Media (HRM) is one house, built from the ground up in Kansas City, every room proving itself with records instead of promises. Developer portfolio: [therealhowardrice.cricket](https://therealhowardrice.cricket).
+
+**Blueback media:** [Blueback Radio](https://bluebackradio.com) (Ezmerelda in chat, Blueback TV, games), [Blueback World News](https://bluebackworldnews.com) (weekly paper, civic docket in layman's terms, youth reporters), [Blueback Broadcast](https://bluebackbroadcast.com) (multi-cam headends) and [Blueback Gaming Casino](https://bluebackgaming.com) (play credits only — not playing for cash, no prizes — AXIOM0-proven floor, Oriole witness). Policies not personalities, education not agitation, solutions not sensationalism.
+
+**The stack:** AXIOM0 → Ollama → Ezmerelda. AXIOM0 is the state layer that works rigorously with partial evidence, separating known from unknown; Ollama is sovereign inference; Ezmerelda is the native intelligence on top — Raspberry Pi at the edge, cloud behind it. [Blueback 3D Engine](https://github.com/therealstablegenius/blueback3dengine) runs on the same discipline: SDF HyperEngine, deterministic pipeline, manifest chain-of-custody.
+
+**Products:** [ELI V53 Workstation](https://eliworkstation.com), [DreamBook Guardian](https://deamcarchersmc.com/dreambook) rider safety, [Say the Name](https://saythename.cricket) speech devices, Hidden Hands beacon event services, Truck It Up and PeerPay (sandbox only).
+
+**The coin:** [AFROLEDGER](https://afroledger.org) — GDK and AFK, 100,000 fixed supply each; an economy for enslaved descendants, where verified good deeds earn rewards people can actually spend. Test-network rehearsal only — practice koins, no value, audit and legal gates ahead.
+
+**The ministry:** Church of the Living Cipher — Worship, Learn, Create, Serve.
+
+Gold HRM seal by Sean Icyroc Raspberry. Coding to provide solutions; money follows working systems.
+
+---
+
 # Blueback Broadcast
 
 Live multi-cam production from the phone up. Phones record the masters, your headend switches the show, and the cloud keeps an eye on every camera from anywhere.
