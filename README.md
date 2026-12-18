@@ -35,3 +35,5 @@ Coming soon: cloud dailies and post, one-click installers, a desktop app, hardwa
 ## Also from Howard
 
 **[The Exotic Bath Company](https://theexoticbathcompany.wordpress.com)**: Heaven & Hell, a Seven Deadly Sins soap series from Kansas City. Seven sins, seven virtues, fourteen bars hand-labeled in Kansas City, plus gift sets. Scrub the hell out of your life. [Shop](https://theexoticbathcompany.wordpress.com/shop/) · [Order](https://theexoticbathcompany.wordpress.com/order/)
+
+**[Blueback World News](https://bluebackworldnews.com)**: Kansas City's weekly paper in print, on the web and on air. Local, regional and national sections, high school and college coverage, The Boom Boom Room for creatives, and Blueback TV.
