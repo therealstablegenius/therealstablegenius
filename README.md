@@ -39,3 +39,29 @@ Coming soon: cloud dailies and post, one-click installers, a desktop app, hardwa
 **[Blueback World News](https://bluebackworldnews.com)**: Kansas City's weekly paper in print, on the web and on air. Local, regional and national sections, high school and college coverage, The Boom Boom Room for creatives, and Blueback TV.
 
 **[AXIOM0 Casino](https://github.com/therealstablegenius/blueback-gaming/tree/main/axiom0-casino)**: A casino built on AXIOM0 — play credits only, not playing for cash. Every spin is an evidence event: seed committed before the bet, payout from published math (exact RTP 93.74% by enumeration), settlement gated by a signed verdict. Ezmerelda hosts and narrates only from settled records; the Oriole independently re-verifies the exported record and sings when it proves itself. Connected rooms: casino floor, Blueback TV lounge, ELI studio and a first-person walkthrough, with Howard dealing. Ezmerelda hosts. AXIOM0 proves. The Oriole testifies.
+
+**[Blueback 3D Engine](https://github.com/therealstablegenius/blueback3dengine)**: Ground-up 3D engine and asset pipeline — AxiomRenderEngine (Three.js PBR) and AxiomHyperEngine v2.0 (SDF raymarched CSG, Q32.32 fixed-point state, zero-GC ring buffer, blackbody Kelvin shader driven by telemetry). Unit 04 alien-grade pipeline: prompt/image-to-mesh provider interface (fail-closed without a configured endpoint), retopology, UV/PBR bake with packed ORM, LOD generation, full invariant validator, deterministic GLB + manifest chain-of-custody. First sealed asset orbital-relay-pod: 43/43 validation checks, rebuild byte-identical. Shader render still to be browser-verified; determinism scoped to fixed-point state.
+
+**[Blueback Gaming Casino](https://bluebackgaming.com)**: A casino built on AXIOM0 — play credits only, not playing for cash. Settlement-gated spins from published math (exact RTP 93.74%), Oriole witness, connected rooms (777 floor, dominoes, Blueback TV lounge, ELI studio, first-person hallway), Howard dealing, Ezmerelda hosting. Sandbox verdict key for now. Source: [blueback-gaming](https://github.com/therealstablegenius/blueback-gaming/tree/main/axiom0-casino).
+
+**[PeerPay](https://github.com/therealstablegenius/blueback-gaming/tree/main/peer-pay)**: Ledger-first payout core — idempotent payouts, signed expiring authorization with dual control, provider-hosted recipient onboarding, fingerprints only. Sandbox only; no real money moved, live mode refused until test mode passes.
+
+**[Orbital Slots / Blueback Casino](https://github.com/therealstablegenius/blueback-gaming/tree/main/orbital-slots)**: Honest-machine slots — no engineered near-misses, net losses labeled, published RTP, locked session limits. Play credits only; live Ollama path untested, never faked.
+
+**AXIOM0**: Local-first municipal accountability from City Clerk's Office experience — hash-chained evidence, signed verdicts, auditable agent sandboxes; work rigorously with partial evidence, never overclaim. Simulation/bench verified, no certification claimed.
+
+**Ezmerelda**: Native intelligence on AXIOM0 — lives in [Blueback Radio](https://bluebackradio.com/ask), hosts the casino from settled records only, rate-capped Ollama advisory with honest local fallback; vehicle command gated until CAN mappings are learned passively.
+
+**[ELI V53 Workstation](https://eliworkstation.com)**: Beat-making and music-video studio in the browser — MPC3000 reborn as a virtual microprocessor, cloud drum machine with endless sound sources.
+
+**[DreamBook Guardian](https://deamcarchersmc.com/dreambook)**: Rider safety for Dreamcatchers M.C. — Crash Guard, I'M OK countdown, medical card, intercom, dashcam, spoken guidance. Dependability over novelty; no safe-outcome guarantee.
+
+**[Say the Name](https://saythename.cricket)**: Communication system for people who have difficulty speaking — Talk (fast adult speech) and Sensory (calm child board), big touch targets, text-to-speech.
+
+**Hidden Hands**: Beacon-network event services — guests near the booth buy the track playing, split at checkout; only artist-controlled music, opt-in. In development.
+
+**[AFROLEDGER](https://afroledger.org)**: An economy for enslaved descendants, where verified good deeds earn rewards people can actually spend. Rehearsal only — test-network practice koins, no value, audit and legal gates ahead.
+
+**[Blueback Radio](https://bluebackradio.com)** · **[Blueback World News](https://bluebackworldnews.com)** · **[Blueback Broadcast](https://bluebackbroadcast.com)**: Kansas City broadcasting under Howard Rice Media — policies not personalities, education not agitation, solutions not sensationalism. HRM gold seal by Sean Icyroc Raspberry.
+
+**Truck It Up**: Hybrid trucking board game with connected rooms, smart dice and a printable board; native app edition in progress.
