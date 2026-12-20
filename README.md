@@ -85,3 +85,5 @@ Coming soon: cloud dailies and post, one-click installers, a desktop app, hardwa
 **[Blueback Radio](https://bluebackradio.com)** · **[Blueback World News](https://bluebackworldnews.com)** · **[Blueback Broadcast](https://bluebackbroadcast.com)**: Kansas City broadcasting under Howard Rice Media — policies not personalities, education not agitation, solutions not sensationalism. HRM gold seal by Sean Icyroc Raspberry.
 
 **Truck It Up**: Hybrid trucking board game with connected rooms, smart dice and a printable board; native app edition in progress.
+
+**[Frogger](https://github.com/therealstablegenius/frogger)**: Motorcycle rides and same-day deliveries for Kansas City, as a phone-first web app. Riders keep 75% of every fare, with no surge pricing. Prototype built and tested; dispatch, payments and licensing come next. [Pitch film](https://therealhowardrice.cricket/frogger-pitch-film.mp4).
