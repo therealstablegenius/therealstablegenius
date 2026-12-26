@@ -24,6 +24,14 @@ Live multi-cam production from the phone up. Phones record the masters, your hea
 
 **Live site:** [bluebackbroadcast.com](https://bluebackbroadcast.com) · [Features](https://bluebackbroadcast.com/features/) · [Platforms](https://bluebackbroadcast.com/platforms/) · [Pricing](https://bluebackbroadcast.com/pricing/) · [Try the studio demo](https://bluebackbroadcast.com/demo/studio/)
 
+## Howard Rice · simulation engineering and education
+
+I build browser-based simulations in Kansas City. For [Blueback University](https://bluebackgaming.com/university), I designed a way for students to compare what they expected with what actually happened. A student can measure a simulated heart rhythm, examine a 3D model from a second angle or compare motion and errors across virtual lab trials.
+
+- The [EKG engine](https://github.com/therealstablegenius/blueback-gaming/blob/main/axiom0-casino/floor/ekg-core.js) generates repeatable rhythm strips. The [tissue solver](https://github.com/therealstablegenius/blueback-gaming/blob/main/axiom0-casino/floor/operating-room-mpm.js) and [motion measurement code](https://github.com/therealstablegenius/blueback-gaming/blob/main/axiom0-casino/floor/operating-room-core.js) power the Operating Room. The anatomy explorer uses credited BodyParts3D models.
+- The [nine-week curriculum](https://github.com/therealstablegenius/blueback-gaming/tree/main/institute/coursework) connects Kansas City’s Third District to learners nationwide. It includes 63 courses across seven tracks, 603 weekly assignments and 335 practice questions across the full 67-course catalog. The four extra-credit courses are Basic Algebra, Howard Rice’s Metacognitive Algebra, Axiom0 and Extended Metacognitive Thinking.
+- I designed the Azure campus backend for email sign-in, named staff accounts, an 80% requirement on each assessment, documented prior learning, revision and appeal histories, and seven reviewed capstones. The campus also connects advising, portfolios, moderated groups, meetups, Blueback TV and career resources. Student access depends on Azure activation.
+
 ## New in 3.2: Blueback Studio
 
 A broadcast switching console that runs in any browser and drives the Blueback headend, OBS Studio or a Blackmagic ATEM (through Bitfocus Companion).
