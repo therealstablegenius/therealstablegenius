@@ -82,6 +82,8 @@ Coming soon: cloud dailies and post, one-click installers, a desktop app, hardwa
 
 **Ezmerelda**: Native intelligence on AXIOM0 — lives in [Blueback Radio](https://bluebackradio.com/ask), hosts the casino from settled records only, rate-capped Ollama advisory with honest local fallback; vehicle command gated until CAN mappings are learned passively.
 
+**[Ezmerelda Vox](https://github.com/therealstablegenius/blueback-gaming/tree/main/packages/aerospace-speech-engine)**: Ezmerelda's mind on Ollama, speaking through Vox Populi — my deterministic formant speech engine: bit-exact replay, eight channels under atomic ownership, an aviation-native text pipeline that speaks digits, flight levels and units correctly, in about 1.3 MB of shared memory. A speech arbitrator serializes her — one voice at a time, host duties before chatter. She hosts the Blueback game house and remembers members by name; when local inference or browser isolation is absent she fails closed to recorded and scripted lines, never a faked connection.
+
 **[ELI V53 Workstation](https://eliworkstation.com)**: Beat-making and music-video studio in the browser — MPC3000 reborn as a virtual microprocessor, cloud drum machine with endless sound sources.
 
 **[DreamBook Guardian](https://deamcarchersmc.com/dreambook)**: Rider safety for Dreamcatchers M.C. — Crash Guard, I'M OK countdown, medical card, intercom, dashcam, spoken guidance. Dependability over novelty; no safe-outcome guarantee.
