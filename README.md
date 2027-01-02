@@ -1,6 +1,6 @@
 # Howard Rice Media — the HRM ecosystem
 
-Howard Rice Media (HRM) is one house, built from the ground up in Kansas City, every room proving itself with records instead of promises. Developer portfolio: [therealhowardrice.cricket](https://therealhowardrice.cricket).
+Howard Rice Media, Inc. (HRM) is one house, built from the ground up in Kansas City, every room proving itself with records instead of promises. Incorporated in Delaware, January 2027. Home: [howardricemedia.com](https://howardricemedia.com). Developer portfolio: [therealhowardrice.cricket](https://therealhowardrice.cricket).
 
 **Blueback media:** [Blueback Radio](https://bluebackradio.com) (Ezmerelda in chat, Blueback TV, games), [Blueback World News](https://bluebackworldnews.com) (weekly paper, civic docket in layman's terms, youth reporters), [Blueback Broadcast](https://bluebackbroadcast.com) (multi-cam headends) and [Blueback Gaming Casino](https://bluebackgaming.com) (play credits only — not playing for cash, no prizes — AXIOM0-proven floor, Oriole witness). Policies not personalities, education not agitation, solutions not sensationalism.
 
@@ -9,6 +9,14 @@ Howard Rice Media (HRM) is one house, built from the ground up in Kansas City, e
 **The stack:** AXIOM0 → Ollama → Ezmerelda. AXIOM0 is the state layer that works rigorously with partial evidence, separating known from unknown; Ollama is sovereign inference; Ezmerelda is the native intelligence on top — Raspberry Pi at the edge, cloud behind it. [Blueback 3D Engine](https://github.com/therealstablegenius/blueback3dengine) runs on the same discipline: SDF HyperEngine, deterministic pipeline, manifest chain-of-custody.
 
 **Products:** [ELI V53 Workstation](https://eliworkstation.com), [DreamBook Guardian](https://deamcarchersmc.com/dreambook) rider safety, [Say the Name](https://saythename.cricket) speech devices, Hidden Hands beacon event services, Truck It Up, PeerPay (sandbox only) and [The Exotic Bath Company Home Collection](https://exoticbathco.com) — eleven collections of personalized luxury metal plates in a SaaS PWA design studio, made to order on an AXIOM0 lifecycle; checkout gated until Stripe test and vendor validation clear.
+
+**The divisions, January 2027:** Blueback Gaming (active engineering and game development) · Blueback University (V15, expanding curriculum; Doctor Academy's 50 missions publicly accessible) · Blueback Living City (map reliability, simulated economy) · Blueback Africa (photorealistic asset development) · Blueback Broadcast & Radio (media and audio infrastructure) · AXIOM0 OS & Audio · Ezmerelda / ELI (AI infrastructure and automation) · AfroLedger (blockchain and data economy) · HRM Credit Union · HRM Media & Entertainment (original productions) · Microsoft Azure integration (hosting and licensing infrastructure). Enterprise status of record: January 2, 2027.
+
+**HRM Credit Union:** [hrm-credit-union](https://github.com/therealstablegenius/hrm-credit-union) — a member-owned credit union app built in house: share draft and share savings accounts, tied into the Azure members backend. Demonstration build — HRM Credit Union is not a chartered or insured credit union, and no real deposits are taken. Its own URL is being registered; a link from the Blueback casino floor will lead to it.
+
+**The Howard Mall:** inside the casino at [bluebackgaming.com](https://bluebackgaming.com) — every room sells something and carries its own screen, an arcade with the full Blueback catalogue, merch stores for the HRM brands, a Visit Kansas City room with real links, the Exotic Bath store, and at the far end a stage and big screen with chairs out front and rotating entertainment.
+
+**Visiphone:** [visiphone.bluebackgaming.com](https://visiphone.bluebackgaming.com) — a free video phone for the few people who matter: one big ANSWER button, a voice that names the caller out loud, and a family safety layer that stays dormant until it is needed. A free resource to find loved ones, attached to the maps.
 
 **The coin:** [AFROLEDGER](https://afroledger.org) — GDK and AFK, 100,000 fixed supply each; an economy for enslaved descendants, where verified good deeds earn rewards people can actually spend. Test-network rehearsal only — practice koins, no value, audit and legal gates ahead.
 
@@ -30,7 +38,7 @@ I build browser-based simulations in Kansas City. For [Blueback University](http
 
 - The [EKG engine](https://github.com/therealstablegenius/blueback-gaming/blob/main/axiom0-casino/floor/ekg-core.js) generates repeatable rhythm strips. The [tissue solver](https://github.com/therealstablegenius/blueback-gaming/blob/main/axiom0-casino/floor/operating-room-mpm.js) and [motion measurement code](https://github.com/therealstablegenius/blueback-gaming/blob/main/axiom0-casino/floor/operating-room-core.js) power the Operating Room. The anatomy explorer uses credited BodyParts3D models.
 - The [nine-week curriculum](https://github.com/therealstablegenius/blueback-gaming/tree/main/institute/coursework) connects Kansas City’s Third District to learners nationwide. It includes 63 courses across seven tracks, 603 weekly assignments and 335 practice questions across the full 67-course catalog. The four extra-credit courses are Basic Algebra, Howard Rice’s Metacognitive Algebra, Axiom0 and Extended Metacognitive Thinking.
-- I designed the Azure campus backend for email sign-in, named staff accounts, an 80% requirement on each assessment, documented prior learning, revision and appeal histories, and seven reviewed capstones. The campus also connects advising, portfolios, moderated groups, meetups, Blueback TV and career resources. Student access depends on Azure activation.
+- I designed the Azure campus backend for email sign-in, named staff accounts, an 80% requirement on each assessment, documented prior learning, revision and appeal histories, and seven reviewed capstones. The campus also connects advising, portfolios, moderated groups, meetups, Blueback TV and career resources. The Azure members backend is live and verified (January 1, 2027): member sign-in and records run on Azure Functions and Cosmos DB.
 
 ## New in 3.2: Blueback Studio
 
@@ -99,3 +107,4 @@ Coming soon: cloud dailies and post, one-click installers, a desktop app, hardwa
 **Truck It Up**: Hybrid trucking board game with connected rooms, smart dice and a printable board; native app edition in progress.
 
 **[Frogger](https://github.com/therealstablegenius/frogger)**: Motorcycle rides and same-day deliveries for Kansas City, as a phone-first web app. Riders keep 75% of every fare, with no surge pricing. Prototype built and tested; dispatch, payments and licensing come next. [Pitch film](https://therealhowardrice.cricket/frogger-pitch-film.mp4).
+
